@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100E">
+  <meta name="description" content="وش السعد — طعم الأكل الأصيل. فول وطعمية طازة في حدائق الأهرام.">
+  <title>وش السعد | طعم الأكل الأصيل</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="وش السعد - الرئيسية">وش السعد</a>
+    <a class="nav-order" href="#menu">شوف القائمة</a>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <h1>وش السعد</h1>
+        <p class="tagline">طعم الأكل الأصيل</p>
+      </div>
+      <figure class="logo-frame">
+        <img src="images/wesh-elsaad-logo.png" alt="الشعار الرسمي الدائري لمطعم وش السعد">
+      </figure>
+      <a class="button hero-button" href="#menu">شوف القائمة <span aria-hidden="true">←</span></a>
+      <div class="hero-note"><span></span> فول وطعمية بطعم البيت</div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">من مطبخنا ليك</p>
+        <h2>قائمة وش السعد</h2>
+        <p>اختار اللي بتحبه واطلبه على واتساب</p>
+      </div>
+      <div class="menu-tools"><label class="search-label" for="product-search">ابحث في القائمة</label><input id="product-search" type="search" placeholder="مثال: فول أو طعمية" autocomplete="off" aria-controls="menu-products"><p id="search-status" aria-live="polite"></p><button id="cart-toggle" class="button cart-toggle" type="button">السلة <span id="cart-count">٠</span></button><aside id="cart-panel" class="cart-panel" hidden aria-live="polite"></aside></div>
+      <div id="menu-products" class="menu-categories" aria-live="polite"></div>
+    </section>
+
+    <section class="delivery section-wrap" id="delivery">
+      <div class="delivery-mark" aria-hidden="true">⌖</div>
+      <div><p class="eyebrow">التوصيل</p><h2>التوصيل داخل حدائق الأهرام فقط.</h2><p>بنوصلك طلبك طازة لحد باب البيت.</p></div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="section-heading"><p class="eyebrow">إحنا قريبين</p><h2>اطلب أو كلمنا</h2><p>للطلب والاستفسار، اتصل أو ابعتلنا واتساب</p></div>
+      <div class="contact-list">
+        <div class="contact-row"><b dir="ltr">٠١٠٧٠٤٣٤١٦١</b><div><a class="button contact-button" href="tel:+201070434161">اتصال</a><a class="button outline-button" href="https://wa.me/201114939753" target="_blank" rel="noopener">واتساب</a></div></div>
+        <div class="contact-row"><b dir="ltr">٠١١١٤٩٣٩٧٥٣</b><div><a class="button contact-button" href="tel:+201114939753">اتصال</a><a class="button outline-button" href="https://wa.me/201114939753" target="_blank" rel="noopener">واتساب</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home">وش السعد</a><p>طعم الأكل الأصيل</p><small>© وش السعد · <a href="image-credits.html">مصادر الصور</a></small></footer>
+  <script src="menu.js" defer></script>
+</body>
+</html>

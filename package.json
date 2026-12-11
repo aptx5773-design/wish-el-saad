@@ -1,0 +1,12 @@
+{
+  "name": "wesh-elsaad-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "موقع وش السعد المحلي",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "prepare:hosting": "node scripts/prepare-firebase-hosting.mjs",
+    "prepare:pages": "node scripts/prepare-pages.mjs"
+  }
+}
